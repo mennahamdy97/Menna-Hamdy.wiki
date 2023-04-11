@@ -1,0 +1,29 @@
+# Getting Started on Nagwa Readers
+
+## What is Nagwa Readers?
+Nagwa Readers is a mobile app developed by [Nagwa Limited](https://www.nagwa.com/en/about/). It provides the user with captivating picture books, which target children aged from 2 to 7. The user can enjoy a visual and audiotory experience on the app by following the original illustrations in each book; reading the clear, easy-to-follow text; and listening to its voiceover.
+
+Nagwa Readers is available for Android 5.0 and up, and iOS.
+
+## How to Get the App?
+
+1. View the app on **Google Play Store** or **Apple App Store** on your device
+2. Click **install** to install the app on your device
+
+## How to Get a Quick Start on the App?
+
+1. Open **Nagwa Readers** on your device
+2. Enter your phone number in the assigned space
+3. Press **Continue**
+4. Type the OTP you shall receive in its assigned blocks and press **Log in**
+
+After finishing these steps, you can enjoy our wide range of picture books!
+
+## How to Open a Picture Book?
+
+1. Click on the picture book you want to view
+2. Click on the **downward arrow icon** to download the book
+3. Wait until you see a **book**** icon** instead of the **downward arrow icon**
+4. Click on the **book icon** to view the picture book
+
+
