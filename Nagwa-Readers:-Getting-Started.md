@@ -10,12 +10,15 @@ Nagwa Readers is available for Android 5.0 and up, and iOS.
 
 ## How to Get the App?
 
-1. View the app on **Google Play Store** or **Apple App Store** on your device
+1. View the app on [**Google Play Store**](https://play.google.com/store/apps/details?id=com.nagwa.readers&hl=en&gl=US&pli=1) or [**Apple App Store**](https://apps.apple.com/us/app/nagwa-readers/id1580391742) on your device
 2. Click **install** to install the app on your device
 
 ## How to Get a Quick Start on the App?
 
 1. Open **Nagwa Readers** on your device
+
+![](https://github.com/mennahamdy97/Menna-Hamdy/blob/main/app%202.jpg)
+
 2. Enter your phone number in the assigned space
 3. Press **Continue**
 4. Type the OTP you shall receive in its assigned blocks and press **Log in**
@@ -26,6 +29,11 @@ After finishing these steps, you can enjoy our wide range of picture books!
 
 1. Click on the picture book you want to view
 2. Click on the **downward arrow icon** to download the book
+
+![app 3](https://user-images.githubusercontent.com/128139649/231218300-5c3f3254-6889-4fc4-9381-76ade54731c4.jpg)
+
+
 3. Wait until you see a **book**** icon** instead of the **downward arrow icon**
 4. Click on the **book icon** to view the picture book
 
+![app 4](https://user-images.githubusercontent.com/128139649/231218578-87d77f52-d9d9-4b94-9d3f-f0be54999d6d.jpg)
