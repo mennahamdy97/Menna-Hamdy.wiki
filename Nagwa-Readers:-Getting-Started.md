@@ -1,5 +1,5 @@
 # Getting Started on Nagwa Readers
-
+_Disclaimer: This document is written for practice and it does not fall under the supervision of the developer. Therefore, the information mentioned may be inaccurate or outdated._
 ## What is Nagwa Readers?
 
 ![](https://github.com/mennahamdy97/Menna-Hamdy/blob/main/app%201.jpg)
