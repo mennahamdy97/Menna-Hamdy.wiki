@@ -2,6 +2,8 @@
 
 ## What is Nagwa Readers?
 
+![](https://github.com/mennahamdy97/Menna-Hamdy/blob/main/app%201.jpg)
+
 Nagwa Readers is a mobile app developed by [Nagwa Limited](https://www.nagwa.com/en/about/). It provides the user with captivating picture books, which target children aged from 2 to 7. The user can enjoy a visual and audiotory experience on the app by following the original illustrations in each book; reading the clear, easy-to-follow text; and listening to its voiceover.
 
 Nagwa Readers is available for Android 5.0 and up, and iOS.
