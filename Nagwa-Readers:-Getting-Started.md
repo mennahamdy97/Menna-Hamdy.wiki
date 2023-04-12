@@ -43,7 +43,7 @@ After finishing these steps, you can enjoy our wide range of picture books!
 To switch between Arabic and English stories on the app, you need to switch the language of the whole app by following these steps:
 1. Click on the **earth icon** on the top of the home screen
 
-![5](https://user-images.githubusercontent.com/128139649/231572191-88de01cf-10f8-4f87-8a1b-3449f879949a.jpg)
+![5](https://user-images.githubusercontent.com/128139649/231573831-f149406e-2913-42cf-acbe-869e06ec7d4f.jpg)
 
 
 2. Select the language you would like to continue with
