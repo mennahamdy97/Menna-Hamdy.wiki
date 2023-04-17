@@ -25,6 +25,13 @@ Nagwa Readers is available for Android 5.0 and up, and iOS.
 
 After finishing these steps, you can enjoy our wide range of picture books!
 
+## A Quick Look at the App's Interface
+
+To get a quick start on the app, here's your guide on how to navigate through:
+
+![Presentation1](https://user-images.githubusercontent.com/128139649/232501367-4d1d9232-73a2-46c6-aeef-f19a8fa4137f.jpg)
+
+
 ## How to Open a Picture Book?
 
 1. Click on the picture book you want to view
