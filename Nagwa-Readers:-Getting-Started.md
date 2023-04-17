@@ -25,12 +25,21 @@ Nagwa Readers is available for Android 5.0 and up, and iOS.
 
 After finishing these steps, you can enjoy our wide range of picture books!
 
-## A Quick Look at the App's Interface
+## A Quick Look at the App's Home Page
 
 To get a quick start on the app, here's your guide on how to navigate through:
 
 ![Presentation1](https://user-images.githubusercontent.com/128139649/232501367-4d1d9232-73a2-46c6-aeef-f19a8fa4137f.jpg)
 
+You can use your **user's profile** to view anything related to your account on Nagwa Readers (i.e. subscription plan, name and phone number, etc.)
+
+From **language settings**, you can easily switch between Arabic and English so you can read any of the picture books in the language you prefer.
+
+With **search**, you can search with keywords for the picture book you want to view. You can also view more picture books from an author or an illustrator you prefer by typing their name.
+
+To filter stories based on **age groups**, you can just click on the age group you need.
+
+At the bottom of the scree, you can flip through the pages. The first to your left is the app's **home page**. The second is the **downloads**, where you'll find all the picture books you've downloaded. The third page is your **favourites**, where you can view all the picture books you've liked.
 
 ## How to Open a Picture Book?
 
